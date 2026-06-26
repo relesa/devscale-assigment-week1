@@ -1,0 +1,35 @@
+{
+  "name": "basic-llm-usecases",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "assignment:double-charge": "tsx src/01-assignment-double-charge.ts",
+    "assignment:meeting": "tsx src/02-assignment-meeting-transcript.ts",
+    "assignment:company": "tsx src/03-assignment-company-profile.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.6.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@anvia/core": "^0.7.1",
+    "@anvia/openai": "^0.3.13",
+    "@tavily/core": "^0.7.6",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
+  }
+}

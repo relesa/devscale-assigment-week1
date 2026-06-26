@@ -1,0 +1,10 @@
+Maya: We need to launch the beta next Friday, but only for existing Pro users.
+Rafi: I agree, but the onboarding checklist is not finished yet.
+Nina: Payment retry emails are also not tested. That could create support tickets.
+Maya: Decision: beta launch is next Friday for Pro users only.
+Rafi: Action item for me: finish onboarding checklist by Tuesday.
+Nina: Action item for me: test payment retry emails by Wednesday.
+Maya: Risk: if payment emails fail, customers may think they were charged incorrectly.
+Rafi: We should prepare a support macro before launch.
+Nina: Decision: no public announcement until we confirm payment retry is stable.
+END
